@@ -1,0 +1,45 @@
+name: A theme you made
+description: Send in a theme for others to use
+title: "Theme: "
+labels: ["theme"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This page is public. [How to make a theme](https://github.com/Hemosoo/table-themes/blob/main/CONTRIBUTING.md) says how to export one and what to check first.
+  - type: input
+    id: name
+    attributes:
+      label: What is it called?
+    validations:
+      required: true
+  - type: input
+    id: maker
+    attributes:
+      label: Whose name goes next to it?
+      description: A nickname is fine. It is shown wherever the theme is listed.
+    validations:
+      required: true
+  - type: textarea
+    id: file
+    attributes:
+      label: The theme
+      description: Drop the exported .json file here, and a screenshot of the table.
+    validations:
+      required: true
+  - type: textarea
+    id: about
+    attributes:
+      label: Anything to say about it?
+      description: One line for the list, where the idea came from, who drew the pictures.
+  - type: checkboxes
+    id: agree
+    attributes:
+      label: Before you send it
+      options:
+        - label: I am 18 or older.
+          required: true
+        - label: I made everything in it, or have permission to share it.
+          required: true
+        - label: I agree to [the terms](https://github.com/Hemosoo/table-themes/blob/main/LICENSE.md). The theme stays mine, and it may be shown here and included in the extension, free or paid, with my name.
+          required: true
