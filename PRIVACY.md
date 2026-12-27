@@ -2,7 +2,7 @@
 
 PokerNow Customizer changes how your PokerNow table looks. It is an independent, unofficial project: it is not affiliated with, endorsed by or made by PokerNow. This policy covers the extension only. PokerNow has [a policy of its own](https://network.pokernow.com/privacy).
 
-Last changed: 26 December 2026. It describes version 0.5.1.
+Last changed: 27 December 2026. It describes version 0.5.2.
 
 ## In short
 
@@ -25,7 +25,7 @@ All of this is used at once, in that tab, and forgotten when the hand or the pag
 | What | Where | For how long |
 | --- | --- | --- |
 | Your themes, settings and favourites | Chrome's storage for the extension | Until you reset them or remove the extension |
-| Pictures you choose as card backs | The extension's own database in Chrome | Until you remove the extension |
+| Pictures you add to a theme, without the hidden details a photo can carry | The extension's own database in Chrome | Until you remove the extension |
 | How the studio's window is arranged | The extension's own page storage | Until you remove the extension |
 | Whether an open PokerNow tab could be read: a status and how many tables, seats and cards were found. No names, cards or addresses | Chrome's memory for this session | Until you close Chrome |
 | The extension's own faults: what failed and where in its code. Links, addresses and e-mail addresses are taken out first | Chrome's storage for the extension | The latest 20, for 14 days at most |
@@ -38,7 +38,7 @@ Removing the extension from Chrome removes all of it. A theme you export is a fi
 
 ## When you send in a theme
 
-You export the theme to a file and attach it to a form on GitHub yourself. The file holds the theme's name, words, colours, choices and pictures, and when it was made and last changed. It says nothing about you or your games. Pictures are kept exactly as you added them, and a photo can carry the place and time it was taken. What you send is public.
+You export the theme to a file and attach it to a form on GitHub yourself. The file holds the theme's name, words, colours, choices and pictures, and when it was made and last changed. It says nothing about you or your games. Pictures go in without the hidden details a photo can carry, such as where, when and on which phone it was taken. What you send is public.
 
 ## Permissions
 

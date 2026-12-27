@@ -23,7 +23,7 @@ A theme can carry two:
 
 PNG, JPEG or WebP, up to 2 MB each. Card backs are small on the screen: a few bold shapes read better than fine detail.
 
-**Careful with photos.** A photo from a phone can carry the place and time it was taken, and the extension keeps the picture exactly as you gave it. Take a screenshot of the photo and use that instead.
+**Photos.** A photo can carry the place and time it was taken. From version 0.5.2 the extension leaves that out and keeps only the picture. What the picture itself shows is up to you: look for faces, addresses and number plates.
 
 ## Before you send it
 

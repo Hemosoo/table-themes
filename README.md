@@ -28,6 +28,6 @@ Everything is done in the extension: pick colours, a deck, a card back and effec
 
 ## What this place is
 
-This is where themes, problem reports and ideas go. The extension's own code is not here and is not open source. Themes belong to the people who made them: see [the terms](LICENSE.md).
+This is where themes, problem reports and ideas go. The extension's own code is not here and is not open source. Themes belong to the people who made them: see [the terms](LICENSE.md). The extension contains parts made by others, [listed here](THIRD_PARTY_NOTICES.md).
 
 PokerNow Customizer is an independent, unofficial project. It is not affiliated with, endorsed by or made by PokerNow. It is for play chips only and for adults.
