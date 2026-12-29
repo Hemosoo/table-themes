@@ -2,7 +2,7 @@
 
 PokerNow Customizer changes how your PokerNow table looks. It is an independent, unofficial project: it is not affiliated with, endorsed by or made by PokerNow. This policy covers the extension only. PokerNow has [a policy of its own](https://network.pokernow.com/privacy).
 
-Last changed: 27 December 2026. It describes version 0.5.2.
+Last changed: 29 December 2026. It describes version 0.5.4.
 
 ## In short
 
@@ -35,10 +35,6 @@ Removing the extension from Chrome removes all of it. A theme you export is a fi
 ## When you report a problem
 
 **Report a problem** and **Suggest an idea** open a form on GitHub in a new tab, filled in with what you wrote and, if you leave it ticked, technical details: the extension's version, the theme and settings in use, your browser, screen and graphics card, and the faults listed above. You see all of it first and can change it. Nothing is sent until you press GitHub's own button, which needs a GitHub account and makes the report public. [GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) applies there.
-
-## When you send in a theme
-
-You export the theme to a file and attach it to a form on GitHub yourself. The file holds the theme's name, words, colours, choices and pictures, and when it was made and last changed. It says nothing about you or your games. Pictures go in without the hidden details a photo can carry, such as where, when and on which phone it was taken. What you send is public.
 
 ## Permissions
 

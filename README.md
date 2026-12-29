@@ -1,33 +1,17 @@
-# Table themes
+# PokerNow Customizer: help
 
-Themes made by players for **PokerNow Customizer**, a Chrome extension that changes how your PokerNow table looks. Only you see your theme: nobody else at the table has to install anything.
+**PokerNow Customizer** is a Chrome extension that changes how your PokerNow table looks. This page is for telling us what went wrong, or what you would like to see.
 
-[Send a theme](https://github.com/Hemosoo/table-themes/issues/new?template=theme.yml) · [Report a problem](https://github.com/Hemosoo/table-themes/issues/new?template=problem.yml) · [Suggest an idea](https://github.com/Hemosoo/table-themes/issues/new?template=idea.yml) · [Privacy policy](PRIVACY.md)
+[Report a problem](https://github.com/Hemosoo/table-themes/issues/new?template=problem.yml) · [Suggest an idea](https://github.com/Hemosoo/table-themes/issues/new?template=idea.yml) · [Privacy policy](PRIVACY.md) · [What others made](THIRD_PARTY_NOTICES.md)
 
-## Themes
+The easiest way is **Report a problem** inside the extension: it fills the form in for you, and you see everything before you send it.
 
-### Night Ferry
+Reports here are public. Please leave out player names and links to your games, and crop them out of screenshots.
 
-![A deep blue table with an orange rim, cream cards and a ferry drawn on the card backs](themes/night-ferry.webp)
+## Good to know
 
-The last boat home: deep water, cream paper and signal orange. By the maker of PokerNow Customizer, as an example of a theme with its own card back.
+- It changes the look, never the game. Only you see it, and nobody else at the table has to install anything.
+- **Alt+Shift+P** shows PokerNow's own table. Press it again to come back.
+- After installing or updating, refresh any PokerNow game that was already open.
 
-[Get the file](themes/night-ferry.json)
-
-## Use one
-
-1. Open the theme's file here and press **Download raw file**.
-2. Open the extension from its icon in Chrome.
-3. Choose **Import a theme** (in the full view it is on the **Settings** page), then **Choose a file…**.
-
-The theme is in use straight away. A theme file holds colours, choices, words and at most two pictures. It cannot contain code, and the extension checks every file before it uses it.
-
-## Make one
-
-Everything is done in the extension: pick colours, a deck, a card back and effects, and add your own pictures if you like. [How to make a theme and send it](CONTRIBUTING.md) takes you through it.
-
-## What this place is
-
-This is where themes, problem reports and ideas go. The extension's own code is not here and is not open source. Themes belong to the people who made them: see [the terms](LICENSE.md). The extension contains parts made by others, [listed here](THIRD_PARTY_NOTICES.md).
-
-PokerNow Customizer is an independent, unofficial project. It is not affiliated with, endorsed by or made by PokerNow. It is for play chips only and for adults.
+PokerNow Customizer is an independent, unofficial project. It is not affiliated with, endorsed by or made by PokerNow. It is for play chips only and for adults. Its code is not here and is not open source.
