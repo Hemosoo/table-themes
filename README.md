@@ -1,6 +1,6 @@
-# PokerNow Customizer: help
+# Poker Themes: help
 
-**PokerNow Customizer** is a Chrome extension that changes how your PokerNow table looks. This page is for telling us what went wrong, or what you would like to see.
+**Poker Themes** is a Chrome extension that changes how your PokerNow table looks. This page is for telling us what went wrong, or what you would like to see. It used to be called PokerNow Customizer.
 
 [Report a problem](https://github.com/Hemosoo/table-themes/issues/new?template=problem.yml) · [Suggest an idea](https://github.com/Hemosoo/table-themes/issues/new?template=idea.yml) · [Privacy policy](PRIVACY.md) · [What others made](THIRD_PARTY_NOTICES.md)
 
@@ -14,4 +14,4 @@ Reports here are public. Please leave out player names and links to your games, 
 - **Alt+Shift+P** shows PokerNow's own table. Press it again to come back.
 - After installing or updating, refresh any PokerNow game that was already open.
 
-PokerNow Customizer is an independent, unofficial project. It is not affiliated with, endorsed by or made by PokerNow. It is for play chips only and for adults. Its code is not here and is not open source.
+Poker Themes is an independent, unofficial project. It is not affiliated with, endorsed by or made by PokerNow. It is for play chips only and for adults. Its code is not here and is not open source.

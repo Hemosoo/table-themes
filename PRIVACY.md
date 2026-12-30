@@ -1,8 +1,8 @@
 # Privacy policy
 
-PokerNow Customizer changes how your PokerNow table looks. It is an independent, unofficial project: it is not affiliated with, endorsed by or made by PokerNow. This policy covers the extension only. PokerNow has [a policy of its own](https://network.pokernow.com/privacy).
+Poker Themes changes how your PokerNow table looks. It is an independent, unofficial project: it is not affiliated with, endorsed by or made by PokerNow. This policy covers the extension only. PokerNow has [a policy of its own](https://network.pokernow.com/privacy).
 
-Last changed: 29 December 2026. It describes version 0.5.4.
+Last changed: 30 December 2026. It describes version 0.5.8, the first one under this name: before that it was called PokerNow Customizer.
 
 ## In short
 
