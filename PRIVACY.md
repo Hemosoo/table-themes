@@ -2,13 +2,14 @@
 
 Poker Themes changes how your PokerNow table looks. It is an independent, unofficial project: it is not affiliated with, endorsed by or made by PokerNow. This policy covers the extension only. PokerNow has [a policy of its own](https://network.pokernow.com/privacy).
 
-Last changed: 30 December 2026. It describes version 0.5.8, the first one under this name: before that it was called PokerNow Customizer.
+Last changed: 30 December 2026. It describes version 0.5.9. Up to 0.5.7 the extension was called PokerNow Customizer.
 
 ## In short
 
 - Nothing about you, your games or how you use the extension is sent to us or to anybody else.
 - There is no account, no analytics, no advertising and no tracking of any kind.
 - Your themes and settings stay in your browser, on your computer.
+- It says what it reads the first time it opens, and reads nothing at a table until you press **Agree and continue**.
 
 ## What it reads, and why
 
@@ -16,7 +17,7 @@ The extension runs only on PokerNow game pages (`pokernow.com/games/…`). There
 
 - the cards that are face up on your screen, and the backs of those that are not;
 - bets, stacks, the pot, whose turn it is and the time left;
-- the names, seats, status and emoji shown at the table.
+- the names, pictures, seats, status and emoji shown at the table.
 
 All of this is used at once, in that tab, and forgotten when the hand or the page is gone. It is not saved and not sent. The extension does not look for cards that are not shown to you, does not read chat, the log or messages, and does not look at PokerNow's network traffic, your PokerNow account, your cookies or your camera and microphone.
 
