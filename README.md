@@ -11,7 +11,7 @@ Reports here are public. Please leave out player names and links to your games, 
 ## Good to know
 
 - It changes the look, never the game. Only you see it, and nobody else at the table has to install anything.
-- **Alt+Shift+P** shows PokerNow's own table. Press it again to come back.
+- **Alt+P** shows PokerNow's own table, on a Mac **Control+Shift+P**. Press it again to come back. The studio's Settings page has a button to change the keys.
 - After installing or updating, refresh any PokerNow game that was already open.
 
 Poker Themes is an independent, unofficial project. It is not affiliated with, endorsed by or made by PokerNow. It is for play chips only and for adults. Its code is not here and is not open source.
